@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRM Cold Leads</title>
+  <link rel="stylesheet" href="/ui/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <h1>Cold Leads Console</h1>
+      <p>Select cold leads, run enrichment jobs, and promote them into prospects.</p>
+      <div class="nav-buttons">
+        <button class="nav-btn active" type="button" onclick="window.location.href='/ui/'">Cold Leads</button>
+        <button class="nav-btn" type="button" onclick="window.location.href='/ui/prospects.html'">Prospects</button>
+        <button class="nav-btn" type="button" onclick="window.location.href='/ui/customers.html'">Customers</button>
+      </div>
+    </section>
+
+    <section class="panel actions">
+      <div class="controls">
+        <button id="refreshCompanies">Refresh Companies</button>
+        <button id="selectVisible">Select Visible</button>
+        <button id="clearSelection">Clear Selection</button>
+        <button id="startScrape" class="primary">Create Scrape Job</button>
+      </div>
+      <div id="selectionMeta">0 selected</div>
+    </section>
+
+    <section class="cold-layout">
+      <article class="panel cold-monitor-panel">
+        <header>
+          <h2>Job Monitor</h2>
+        </header>
+        <div id="activeJob" class="job-card muted">No active job.</div>
+        <h3>Latest Jobs</h3>
+        <ul id="jobsList" class="job-list"></ul>
+      </article>
+
+      <article class="panel cold-table-panel">
+        <header>
+          <h2>Cold Leads</h2>
+        </header>
+        <div class="table-wrap cold-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th></th>
+                <th>ID</th>
+                <th>Company</th>
+                <th>Category</th>
+                <th>Employees</th>
+                <th>Contact</th>
+                <th>Title</th>
+                <th>City</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Website</th>
+                <th>State</th>
+                <th>Score</th>
+                <th>Enrichment</th>
+                <th>Source URL</th>
+                <th>Error</th>
+                <th>Description</th>
+                <th>Enriched At</th>
+              </tr>
+            </thead>
+            <tbody id="companiesBody"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="/ui/app.js"></script>
+</body>
+</html>

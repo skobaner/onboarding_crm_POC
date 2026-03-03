@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRM Customers</title>
+  <link rel="stylesheet" href="/ui/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <h1>Customers</h1>
+      <p>Active customer list with customer-since dates and engagement details.</p>
+      <div class="nav-buttons">
+        <button class="nav-btn" type="button" onclick="window.location.href='/ui/'">Cold Leads</button>
+        <button class="nav-btn" type="button" onclick="window.location.href='/ui/prospects.html'">Prospects</button>
+        <button class="nav-btn active" type="button" onclick="window.location.href='/ui/customers.html'">Customers</button>
+      </div>
+    </section>
+
+    <section class="panel actions">
+      <div class="controls">
+        <button id="refreshCustomers" class="primary">Refresh Customers</button>
+      </div>
+      <div id="customersMeta">Ready</div>
+    </section>
+
+    <section class="panel">
+      <header>
+        <h2>Customer Table</h2>
+      </header>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Company</th>
+              <th>Category</th>
+              <th>Contact</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Website</th>
+              <th>Score</th>
+              <th>Customer Since</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody id="customersBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/ui/customers.js"></script>
+</body>
+</html>
